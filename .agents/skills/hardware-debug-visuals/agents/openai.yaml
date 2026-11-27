@@ -1,0 +1,6 @@
+interface:
+  display_name: "硬件调试结果配图"
+  short_description: "用同版 PCB 和原理图标出接线、返修与表计测点，直接在聊天中交付"
+
+policy:
+  allow_implicit_invocation: false

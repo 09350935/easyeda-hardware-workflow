@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+outputs/
+backups/
+*.eprj2
+*.eprj3
+*.epro
+*.esch2
+*.epcb2
+*.kicad_*
+*.zip
+*.log
